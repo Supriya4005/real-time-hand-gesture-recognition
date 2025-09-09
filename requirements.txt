@@ -1,0 +1,8 @@
+# Webcam capture, image processing, and visualization
+opencv-python>=4.9.0  
+
+# Hand landmark detection (21 points)
+mediapipe>=0.10.8  
+
+# Numerical calculations (distances, arrays)
+numpy>=1.24.0  
